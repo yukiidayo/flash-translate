@@ -1,0 +1,11 @@
+{
+  "flashTranslate.description": "Translate text instantly and beautifully with a premium, multi-functional VSCode extension.",
+  "flashTranslate.command.translate": "Flash Translate: Translate Selected Text",
+  "flashTranslate.command.openPanel": "Flash Translate: Open Sidebar Panel",
+  "flashTranslate.view.name": "Instant Translator",
+  "flashTranslate.config.uiLanguage.description": "Configure the display language for the Flash Translate interface.",
+  "flashTranslate.config.uiLanguage.auto": "Auto (Follow VSCode system settings)",
+  "flashTranslate.config.uiLanguage.ja": "Japanese (日本語)",
+  "flashTranslate.config.uiLanguage.en": "English",
+  "flashTranslate.config.uiLanguage.ko": "Korean (한국어)"
+}

@@ -1,0 +1,11 @@
+{
+  "flashTranslate.description": "エディタ上のテキストを「一瞬で、美しく、言葉を繋ぐ」超高速・多機能・プレミアム翻訳拡張機能。",
+  "flashTranslate.command.translate": "フラッシュ翻訳: 選択範囲のテキストを翻訳する",
+  "flashTranslate.command.openPanel": "フラッシュ翻訳: サイドバーパネルを開く",
+  "flashTranslate.view.name": "インスタント翻訳",
+  "flashTranslate.config.uiLanguage.description": "Flash Translate インターフェースの表示言語を設定します。",
+  "flashTranslate.config.uiLanguage.auto": "自動 (VSCodeのシステム言語に従う)",
+  "flashTranslate.config.uiLanguage.ja": "日本語 (Japanese)",
+  "flashTranslate.config.uiLanguage.en": "英語 (English)",
+  "flashTranslate.config.uiLanguage.ko": "韓国語 (Korean)"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "flash-translate",
+  "displayName": "Flash Translate",
+  "description": "%flashTranslate.description%",
+  "version": "0.0.1",
+  "publisher": "yukiidayo",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Languages",
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "flash-translate.translate",
+        "title": "%flashTranslate.command.translate%"
+      },
+      {
+        "command": "flash-translate.openPanel",
+        "title": "%flashTranslate.command.openPanel%"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "flash-translate.translate",
+        "key": "ctrl+alt+t",
+        "mac": "cmd+opt+t",
+        "when": "editorTextFocus && editorHasSelection"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "flash-translate.translate",
+          "when": "editorHasSelection",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "flash-translate-container",
+          "title": "Flash Translate",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "flash-translate-container": [
+        {
+          "type": "webview",
+          "id": "flash-translate-sidebar",
+          "name": "%flashTranslate.view.name%"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Flash Translate",
+      "properties": {
+        "flashTranslate.uiLanguage": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "ja",
+            "en",
+            "ko"
+          ],
+          "enumDescriptions": [
+            "%flashTranslate.config.uiLanguage.auto%",
+            "%flashTranslate.config.uiLanguage.ja%",
+            "%flashTranslate.config.uiLanguage.en%",
+            "%flashTranslate.config.uiLanguage.ko%"
+          ],
+          "description": "%flashTranslate.config.uiLanguage.description%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "node esbuild.js",
+    "watch": "node esbuild.js --watch"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.18",
+    "@types/vscode": "^1.75.0",
+    "esbuild": "^0.17.5",
+    "typescript": "^4.9.4"
+  }
+}

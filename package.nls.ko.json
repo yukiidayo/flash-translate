@@ -1,0 +1,11 @@
+{
+  "flashTranslate.description": "에디터 위의 텍스트를 순식간에, 아름답게, 언어를 이어주는 초고속 다기능 프리미엄 번역 확장 기능.",
+  "flashTranslate.command.translate": "플래시 번역: 선택한 텍스트 번역",
+  "flashTranslate.command.openPanel": "플래시 번역: 사이드바 패널 열기",
+  "flashTranslate.view.name": "인스턴트 번역기",
+  "flashTranslate.config.uiLanguage.description": "Flash Translate 인터페이스의 표시 언어를 설정합니다.",
+  "flashTranslate.config.uiLanguage.auto": "자동 (VSCode 시스템 설정을 따름)",
+  "flashTranslate.config.uiLanguage.ja": "일본어 (日本語)",
+  "flashTranslate.config.uiLanguage.en": "영어 (English)",
+  "flashTranslate.config.uiLanguage.ko": "한국어 (Korean)"
+}
